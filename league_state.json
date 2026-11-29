@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:43:56.491107+00:00",
+  "generated_at": "2026-11-29T17:48:18.807366+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 12,
@@ -272,12 +272,6 @@
           "nfl_team": "BAL"
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "nfl_team": "CIN"
-        },
-        {
           "player_id": "5849",
           "name": "Kyler Murray",
           "position": "QB",
@@ -314,6 +308,12 @@
           "nfl_team": "PHI"
         },
         {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "nfl_team": "JAX"
+        },
+        {
           "player_id": "9493",
           "name": "Puka Nacua",
           "position": "WR",
@@ -333,8 +333,8 @@
         "8146",
         "2216",
         "13394",
-        "11604",
-        "4147",
+        "9480",
+        "11576",
         "11566"
       ],
       "reserve": [
@@ -1096,6 +1096,12 @@
           "nfl_team": "JAX"
         },
         {
+          "player_id": "6783",
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "nfl_team": "CLE"
+        },
+        {
           "player_id": "7523",
           "name": "Trevor Lawrence",
           "position": "QB",
@@ -1150,6 +1156,7 @@
         "12545"
       ],
       "reserve": [
+        "5859",
         "5927"
       ],
       "taxi": [
@@ -2034,6 +2041,56 @@
           "display_name": "michaelkies"
         }
       ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1432804217235451904",
+      "transaction_week": 12,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795969654906,
+      "adds": [
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "nfl_team": "JAX",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "nfl_team": "CIN",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1432790842413682688",
+      "transaction_week": 12,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795966466099,
+      "adds": [
+        {
+          "player_id": "6783",
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "nfl_team": "CLE",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
+        }
+      ],
+      "drops": [],
       "draft_picks": []
     },
     {
