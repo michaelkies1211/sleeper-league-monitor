@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:53:32.959595+00:00",
+  "generated_at": "2026-12-02T08:59:09.959881+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 13,
@@ -157,14 +157,14 @@
       ],
       "starters": [
         "4984",
-        "6813",
+        "8151",
         "5967",
         "8144",
         "13298",
         "11632",
         "8131",
         "9753",
-        "1166"
+        "12522"
       ],
       "reserve": [
         "10222",
@@ -327,15 +327,15 @@
         }
       ],
       "starters": [
-        "3257",
-        "3198",
+        "11566",
+        "5850",
         "9509",
-        "8146",
+        "11628",
         "2216",
         "13394",
         "9480",
-        "11576",
-        "11566"
+        "6803",
+        "7527"
       ],
       "reserve": [
         "11638",
@@ -596,10 +596,10 @@
           "nfl_team": "DET"
         },
         {
-          "player_id": "4017",
-          "name": "Deshaun Watson",
-          "position": "QB",
-          "nfl_team": "CLE"
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "nfl_team": "CIN"
         },
         {
           "player_id": "6819",
@@ -665,7 +665,7 @@
         "7525",
         "10859",
         "8148",
-        "4017"
+        "11635"
       ],
       "reserve": [
         "6904",
@@ -982,7 +982,7 @@
         "5846",
         "8210",
         "4199",
-        "13301"
+        "13285"
       ],
       "reserve": [
         "8142",
@@ -999,6 +999,12 @@
       "display_name": "jerryweitzman",
       "team_name": "My Bench is Better",
       "players": [
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "nfl_team": "NO"
+        },
         {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
@@ -1052,12 +1058,6 @@
           "name": "Keenan Allen",
           "position": "WR",
           "nfl_team": "SF"
-        },
-        {
-          "player_id": "4177",
-          "name": "Mack Hollins",
-          "position": "WR",
-          "nfl_team": "NE"
         },
         {
           "player_id": "5844",
@@ -1152,8 +1152,8 @@
         "5872",
         "5947",
         "5844",
-        "13337",
-        "12545"
+        "12490",
+        "12506"
       ],
       "reserve": [
         "5859",
@@ -1615,6 +1615,12 @@
           "nfl_team": "MIN"
         },
         {
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "nfl_team": "DEN"
+        },
+        {
           "player_id": "7588",
           "name": "Javonte Williams",
           "position": "RB",
@@ -1652,19 +1658,19 @@
         }
       ],
       "starters": [
-        "11563",
-        "8155",
+        "8183",
+        "12533",
         "7588",
         "8112",
         "12519",
         "9488",
         "8130",
         "6794",
-        "1373"
+        "11563"
       ],
       "reserve": [
         "11618",
-        "8183"
+        "5022"
       ],
       "taxi": [
         "13274",
@@ -1814,6 +1820,76 @@
       "draft_picks": []
     },
     {
+      "transaction_id": "1433644649712455680",
+      "transaction_week": 12,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796170029623,
+      "adds": [
+        {
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "nfl_team": "CIN",
+          "roster_id": 4,
+          "team_name": "MEDIC! ",
+          "display_name": "robshanahan"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1433643844460613632",
+      "transaction_week": 12,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796169837635,
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "4017",
+          "name": "Deshaun Watson",
+          "position": "QB",
+          "nfl_team": "CLE",
+          "roster_id": 4,
+          "team_name": "MEDIC! ",
+          "display_name": "robshanahan"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1433615471072022528",
+      "transaction_week": 12,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796163072893,
+      "adds": [
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "nfl_team": "NO",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "4177",
+          "name": "Mack Hollins",
+          "position": "WR",
+          "nfl_team": "NE",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
       "transaction_id": "1432804217235451904",
       "transaction_week": 12,
       "type": "free_agent",
@@ -1858,6 +1934,26 @@
           "roster_id": 7,
           "team_name": "My Bench is Better",
           "display_name": "jerryweitzman"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1432195476333023232",
+      "transaction_week": 12,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1795824519765,
+      "adds": [
+        {
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "nfl_team": "DEN",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
         }
       ],
       "drops": [],
