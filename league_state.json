@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:59:09.959881+00:00",
+  "generated_at": "2026-12-03T11:33:03.484823+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 13,
@@ -182,12 +182,6 @@
       "team_name": "To Infinity and Bijan!",
       "players": [
         {
-          "player_id": "10213",
-          "name": "Tre Tucker",
-          "position": "WR",
-          "nfl_team": "LV"
-        },
-        {
           "player_id": "11566",
           "name": "Jayden Daniels",
           "position": "QB",
@@ -216,6 +210,12 @@
           "name": "Ricky Pearsall",
           "position": "WR",
           "nfl_team": "SF"
+        },
+        {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "nfl_team": "ARI"
         },
         {
           "player_id": "12484",
@@ -335,7 +335,7 @@
         "13394",
         "9480",
         "6803",
-        "7527"
+        "11648"
       ],
       "reserve": [
         "11638",
@@ -357,6 +357,12 @@
           "name": "Dalton Kincaid",
           "position": "TE",
           "nfl_team": "BUF"
+        },
+        {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "nfl_team": "NE"
         },
         {
           "player_id": "11610",
@@ -405,12 +411,6 @@
           "name": "Emeka Egbuka",
           "position": "WR",
           "nfl_team": "TB"
-        },
-        {
-          "player_id": "12773",
-          "name": "DJ Uiagalelei",
-          "position": "QB",
-          "nfl_team": "LAC"
         },
         {
           "player_id": "13287",
@@ -498,10 +498,10 @@
         }
       ],
       "starters": [
-        "12773",
+        "6797",
         "12507",
         "12512",
-        "11610",
+        "12492",
         "12514",
         "9500",
         "10236",
@@ -658,7 +658,7 @@
       ],
       "starters": [
         "3163",
-        "8122",
+        "4147",
         "8228",
         "12501",
         "10229",
@@ -1000,12 +1000,6 @@
       "team_name": "My Bench is Better",
       "players": [
         {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
-          "position": "QB",
-          "nfl_team": "NO"
-        },
-        {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
           "position": "RB",
@@ -1058,6 +1052,12 @@
           "name": "Keenan Allen",
           "position": "WR",
           "nfl_team": "SF"
+        },
+        {
+          "player_id": "4972",
+          "name": "Mason Rudolph",
+          "position": "QB",
+          "nfl_team": "PIT"
         },
         {
           "player_id": "5844",
@@ -1153,7 +1153,7 @@
         "5947",
         "5844",
         "12490",
-        "12506"
+        "4972"
       ],
       "reserve": [
         "5859",
@@ -2095,6 +2095,106 @@
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1433940835505831936",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796240645818,
+      "adds": [
+        {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "nfl_team": "ARI",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "nfl_team": "LV",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1433883994079903744",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796227093766,
+      "adds": [
+        {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "nfl_team": "NE",
+          "roster_id": 3,
+          "team_name": "Still under Construction",
+          "display_name": "Zabsocal"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1433883610376581120",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796227002284,
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "12773",
+          "name": "DJ Uiagalelei",
+          "position": "QB",
+          "nfl_team": "LAC",
+          "roster_id": 3,
+          "team_name": "Still under Construction",
+          "display_name": "Zabsocal"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1433860527951454208",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796221499005,
+      "adds": [
+        {
+          "player_id": "4972",
+          "name": "Mason Rudolph",
+          "position": "QB",
+          "nfl_team": "PIT",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "nfl_team": "NO",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
         }
       ],
       "draft_picks": []
