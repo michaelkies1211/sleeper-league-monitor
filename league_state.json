@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:58:35.158082+00:00",
+  "generated_at": "2026-12-04T23:54:42.724741+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 13,
@@ -272,6 +272,12 @@
           "nfl_team": "BAL"
         },
         {
+          "player_id": "4993",
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "nfl_team": "CIN"
+        },
+        {
           "player_id": "5849",
           "name": "Kyler Murray",
           "position": "QB",
@@ -308,12 +314,6 @@
           "nfl_team": "PHI"
         },
         {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "nfl_team": "JAX"
-        },
-        {
           "player_id": "9493",
           "name": "Puka Nacua",
           "position": "WR",
@@ -333,7 +333,7 @@
         "11628",
         "2216",
         "13394",
-        "9480",
+        "4993",
         "6803",
         "11648"
       ],
@@ -1656,9 +1656,9 @@
         "7588",
         "8112",
         "12519",
-        "9488",
-        "8130",
         "6794",
+        "8130",
+        "9488",
         "11563"
       ],
       "reserve": [
@@ -2088,6 +2088,36 @@
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1434690275376136192",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796419326208,
+      "adds": [
+        {
+          "player_id": "4993",
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "nfl_team": "CIN",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "nfl_team": "JAX",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
         }
       ],
       "draft_picks": []
