@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:33:03.484823+00:00",
+  "generated_at": "2026-12-04T07:54:16.792177+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 13,
@@ -164,7 +164,7 @@
         "11632",
         "8131",
         "9753",
-        "12522"
+        "1166"
       ],
       "reserve": [
         "10222",
@@ -809,12 +809,12 @@
       "starters": [
         "6770",
         "8150",
-        "4866",
+        "6790",
         "6786",
-        "10218",
-        "9997",
-        "4217",
+        "9502",
         "8137",
+        "4217",
+        "7543",
         "4943"
       ],
       "reserve": [],
@@ -1318,7 +1318,7 @@
       "starters": [
         "9758",
         "9224",
-        "12527",
+        "11586",
         "7526",
         "6801",
         "11620",
@@ -1618,7 +1618,7 @@
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
-          "nfl_team": "DEN"
+          "nfl_team": null
         },
         {
           "player_id": "7588",
@@ -1950,7 +1950,7 @@
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
-          "nfl_team": "DEN",
+          "nfl_team": null,
           "roster_id": 10,
           "team_name": "Seal Team Nix",
           "display_name": "efritz0"
@@ -2001,7 +2001,7 @@
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
-          "nfl_team": "DEN",
+          "nfl_team": null,
           "roster_id": 10,
           "team_name": "Seal Team Nix",
           "display_name": "efritz0"
