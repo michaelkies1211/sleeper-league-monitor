@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:54:16.792177+00:00",
+  "generated_at": "2026-12-04T16:58:35.158082+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 13,
@@ -895,12 +895,6 @@
           "nfl_team": "TB"
         },
         {
-          "player_id": "3286",
-          "name": "Demarcus Robinson",
-          "position": "WR",
-          "nfl_team": "SF"
-        },
-        {
           "player_id": "3294",
           "name": "Dak Prescott",
           "position": "QB",
@@ -911,12 +905,6 @@
           "name": "Aaron Jones Sr.",
           "position": "RB",
           "nfl_team": "MIN"
-        },
-        {
-          "player_id": "4454",
-          "name": "Kendrick Bourne",
-          "position": "WR",
-          "nfl_team": "ARI"
         },
         {
           "player_id": "4881",
@@ -949,6 +937,12 @@
           "nfl_team": "BUF"
         },
         {
+          "player_id": "8135",
+          "name": "Treylon Burks",
+          "position": "WR",
+          "nfl_team": "WAS"
+        },
+        {
           "player_id": "8142",
           "name": "Alec Pierce",
           "position": "WR",
@@ -979,7 +973,7 @@
         "12481",
         "13279",
         "8134",
-        "5846",
+        "8135",
         "8210",
         "4199",
         "13285"
@@ -989,7 +983,6 @@
         "8161"
       ],
       "taxi": [
-        "13320",
         "13425"
       ]
     },
@@ -2095,6 +2088,56 @@
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1434606286414041088",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796399301678,
+      "adds": [
+        {
+          "player_id": "8135",
+          "name": "Treylon Burks",
+          "position": "WR",
+          "nfl_team": "WAS",
+          "roster_id": 6,
+          "team_name": "PW crush dyn",
+          "display_name": "tpodesta"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "3286",
+          "name": "Demarcus Robinson",
+          "position": "WR",
+          "nfl_team": "SF",
+          "roster_id": 6,
+          "team_name": "PW crush dyn",
+          "display_name": "tpodesta"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1434606186958704640",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796399277966,
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "4454",
+          "name": "Kendrick Bourne",
+          "position": "WR",
+          "nfl_team": "ARI",
+          "roster_id": 6,
+          "team_name": "PW crush dyn",
+          "display_name": "tpodesta"
         }
       ],
       "draft_picks": []
