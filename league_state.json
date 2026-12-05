@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:12:23.707044+00:00",
+  "generated_at": "2026-12-05T23:15:03.640817+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 13,
@@ -334,7 +334,7 @@
         "2216",
         "13394",
         "4993",
-        "6803",
+        "0",
         "11648"
       ],
       "reserve": [
@@ -999,12 +999,6 @@
           "nfl_team": "JAX"
         },
         {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "nfl_team": "TEN"
-        },
-        {
           "player_id": "12506",
           "name": "Harold Fannin Jr.",
           "position": "TE",
@@ -1087,6 +1081,12 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "nfl_team": "JAX"
+        },
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "nfl_team": "NYG"
         },
         {
           "player_id": "6783",
@@ -2088,6 +2088,36 @@
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1435076190225309696",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796511335477,
+      "adds": [
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "nfl_team": "NYG",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "nfl_team": "TEN",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
         }
       ],
       "draft_picks": []
