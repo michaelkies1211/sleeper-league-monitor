@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:27:39.738365+00:00",
+  "generated_at": "2026-12-06T21:51:47.954858+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 13,
@@ -658,7 +658,7 @@
       ],
       "starters": [
         "3163",
-        "4147",
+        "12489",
         "8228",
         "12501",
         "10229",
@@ -1313,7 +1313,7 @@
         "9224",
         "11586",
         "7526",
-        "6801",
+        "8167",
         "11620",
         "1466",
         "8408",
@@ -1369,12 +1369,6 @@
           "name": "Brian Thomas Jr.",
           "position": "WR",
           "nfl_team": "JAX"
-        },
-        {
-          "player_id": "11637",
-          "name": "Keon Coleman",
-          "position": "WR",
-          "nfl_team": "BUF"
         },
         {
           "player_id": "12469",
@@ -1437,6 +1431,12 @@
           "nfl_team": "SF"
         },
         {
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "nfl_team": "SEA"
+        },
+        {
           "player_id": "421",
           "name": "Matthew Stafford",
           "position": "QB",
@@ -1485,7 +1485,7 @@
         "11584",
         "7564",
         "7547",
-        "12540",
+        "4039",
         "9484",
         "13345",
         "7611"
@@ -2085,6 +2085,36 @@
           "name": "Rachaad White",
           "position": "RB",
           "nfl_team": "WAS",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1435397682125365248",
+      "transaction_week": 13,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796587985120,
+      "adds": [
+        {
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "nfl_team": "SEA",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11637",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "nfl_team": "BUF",
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
