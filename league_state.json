@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T04:26:50.586237+00:00",
+  "generated_at": "2026-12-08T16:41:33.967664+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
-  "current_week": 13,
+  "current_week": 14,
   "rosters": [
     {
       "roster_id": 1,
@@ -158,13 +158,13 @@
       "starters": [
         "4984",
         "8151",
-        "5967",
+        "6813",
         "8144",
         "13298",
         "11632",
         "8131",
         "9753",
-        "1166"
+        "12522"
       ],
       "reserve": [
         "10222",
@@ -328,14 +328,14 @@
       ],
       "starters": [
         "11566",
-        "5850",
+        "3198",
         "9509",
-        "11628",
+        "8146",
         "2216",
-        "13394",
-        "4993",
-        "0",
-        "11648"
+        "13276",
+        "11604",
+        "5850",
+        "3257"
       ],
       "reserve": [
         "11638",
@@ -969,7 +969,7 @@
       ],
       "starters": [
         "3294",
-        "9221",
+        "12481",
         "4199",
         "13279",
         "8134",
@@ -1145,8 +1145,8 @@
         "1479",
         "5947",
         "5844",
-        "12506",
-        "4972"
+        "12490",
+        "13269"
       ],
       "reserve": [
         "5859",
@@ -1672,146 +1672,6 @@
     }
   ],
   "transactions": [
-    {
-      "transaction_id": "1430872215687020544",
-      "transaction_week": 11,
-      "type": "waiver",
-      "status": "complete",
-      "created": 1795509029841,
-      "adds": [
-        {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "nfl_team": "LV",
-          "roster_id": 3,
-          "team_name": "Still under Construction",
-          "display_name": "Zabsocal"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "5870",
-          "name": "Daniel Jones",
-          "position": "QB",
-          "nfl_team": "ATL",
-          "roster_id": 3,
-          "team_name": "Still under Construction",
-          "display_name": "Zabsocal"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1430288130228903936",
-      "transaction_week": 11,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795369773016,
-      "adds": [
-        {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "nfl_team": "CIN",
-          "roster_id": 3,
-          "team_name": "Still under Construction",
-          "display_name": "Zabsocal"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "4035",
-          "name": "Alvin Kamara",
-          "position": "RB",
-          "nfl_team": "NO",
-          "roster_id": 3,
-          "team_name": "Still under Construction",
-          "display_name": "Zabsocal"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1430040062250196992",
-      "transaction_week": 11,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795310629002,
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "4137",
-          "name": "James Conner",
-          "position": "RB",
-          "nfl_team": "ARI",
-          "roster_id": 4,
-          "team_name": "MEDIC! ",
-          "display_name": "robshanahan"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1428933837055868928",
-      "transaction_week": 11,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795046884362,
-      "adds": [
-        {
-          "player_id": "10218",
-          "name": "Xavier Hutchinson",
-          "position": "WR",
-          "nfl_team": "HOU",
-          "roster_id": 5,
-          "team_name": "Beantown Bashers ",
-          "display_name": "BeantownBasher"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "11579",
-          "name": "Audric Estime",
-          "position": "RB",
-          "nfl_team": "NO",
-          "roster_id": 5,
-          "team_name": "Beantown Bashers ",
-          "display_name": "BeantownBasher"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1428788203107667968",
-      "transaction_week": 11,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795012162524,
-      "adds": [
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "nfl_team": "JAX",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "13421",
-          "name": "Eli Raridon",
-          "position": "TE",
-          "nfl_team": "NE",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "draft_picks": []
-    },
     {
       "transaction_id": "1433644649712455680",
       "transaction_week": 12,
