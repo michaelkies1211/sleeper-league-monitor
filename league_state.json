@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:36:14.025215+00:00",
+  "generated_at": "2026-12-09T16:38:50.192038+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 14,
@@ -218,6 +218,12 @@
           "nfl_team": "ARI"
         },
         {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "nfl_team": "DET"
+        },
+        {
           "player_id": "12484",
           "name": "Jayden Higgins",
           "position": "WR",
@@ -270,12 +276,6 @@
           "name": "Jacoby Brissett",
           "position": "QB",
           "nfl_team": "BAL"
-        },
-        {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "nfl_team": "CIN"
         },
         {
           "player_id": "5849",
@@ -698,6 +698,12 @@
           "nfl_team": "NO"
         },
         {
+          "player_id": "12509",
+          "name": "Tre' Harris",
+          "position": "WR",
+          "nfl_team": "LAC"
+        },
+        {
           "player_id": "12510",
           "name": "Jalen Milroe",
           "position": "QB",
@@ -792,12 +798,6 @@
           "name": "Tank Dell",
           "position": "WR",
           "nfl_team": "HOU"
-        },
-        {
-          "player_id": "96",
-          "name": "Aaron Rodgers",
-          "position": "QB",
-          "nfl_team": null
         },
         {
           "player_id": "9997",
@@ -1953,6 +1953,36 @@
       "draft_picks": []
     },
     {
+      "transaction_id": "1436109883484176384",
+      "transaction_week": 13,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796757787155,
+      "adds": [
+        {
+          "player_id": "12509",
+          "name": "Tre' Harris",
+          "position": "WR",
+          "nfl_team": "LAC",
+          "roster_id": 5,
+          "team_name": "Beantown Bashers ",
+          "display_name": "BeantownBasher"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "96",
+          "name": "Aaron Rodgers",
+          "position": "QB",
+          "nfl_team": null,
+          "roster_id": 5,
+          "team_name": "Beantown Bashers ",
+          "display_name": "BeantownBasher"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
       "transaction_id": "1435397682125365248",
       "transaction_week": 13,
       "type": "free_agent",
@@ -2188,6 +2218,36 @@
           "roster_id": 7,
           "team_name": "My Bench is Better",
           "display_name": "jerryweitzman"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1436390500134289408",
+      "transaction_week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796824691378,
+      "adds": [
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "nfl_team": "DET",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "4993",
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "nfl_team": "CIN",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
         }
       ],
       "draft_picks": []
