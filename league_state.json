@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:52:25.126141+00:00",
+  "generated_at": "2026-12-11T00:08:32.828167+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 14,
@@ -505,7 +505,7 @@
         "12514",
         "9500",
         "10236",
-        "8132",
+        "9754",
         "4046"
       ],
       "reserve": [
@@ -889,6 +889,12 @@
           "nfl_team": "ATL"
         },
         {
+          "player_id": "13421",
+          "name": "Eli Raridon",
+          "position": "TE",
+          "nfl_team": "NE"
+        },
+        {
           "player_id": "13425",
           "name": "Jalon Daniels",
           "position": "QB",
@@ -923,12 +929,6 @@
           "name": "Drew Lock",
           "position": "QB",
           "nfl_team": "SEA"
-        },
-        {
-          "player_id": "7002",
-          "name": "Juwan Johnson",
-          "position": "TE",
-          "nfl_team": "NO"
         },
         {
           "player_id": "8134",
@@ -1041,6 +1041,12 @@
           "nfl_team": "SF"
         },
         {
+          "player_id": "4177",
+          "name": "Mack Hollins",
+          "position": "WR",
+          "nfl_team": "NE"
+        },
+        {
           "player_id": "4972",
           "name": "Mason Rudolph",
           "position": "QB",
@@ -1087,12 +1093,6 @@
           "name": "Devin Singletary",
           "position": "RB",
           "nfl_team": "NYG"
-        },
-        {
-          "player_id": "6783",
-          "name": "Jerry Jeudy",
-          "position": "WR",
-          "nfl_team": "CLE"
         },
         {
           "player_id": "7523",
@@ -2215,6 +2215,66 @@
           "name": "Spencer Rattler",
           "position": "QB",
           "nfl_team": "NO",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1436749467213639680",
+      "transaction_week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796910275800,
+      "adds": [
+        {
+          "player_id": "13421",
+          "name": "Eli Raridon",
+          "position": "TE",
+          "nfl_team": "NE",
+          "roster_id": 6,
+          "team_name": "PW crush dyn",
+          "display_name": "tpodesta"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "7002",
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "nfl_team": "NO",
+          "roster_id": 6,
+          "team_name": "PW crush dyn",
+          "display_name": "tpodesta"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1436741237439733760",
+      "transaction_week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796908313668,
+      "adds": [
+        {
+          "player_id": "4177",
+          "name": "Mack Hollins",
+          "position": "WR",
+          "nfl_team": "NE",
+          "roster_id": 7,
+          "team_name": "My Bench is Better",
+          "display_name": "jerryweitzman"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "6783",
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "nfl_team": "CLE",
           "roster_id": 7,
           "team_name": "My Bench is Better",
           "display_name": "jerryweitzman"
