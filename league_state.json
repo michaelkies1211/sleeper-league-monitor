@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:01:24.342392+00:00",
+  "generated_at": "2026-12-12T07:42:38.433839+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 14,
@@ -163,7 +163,7 @@
         "13298",
         "11632",
         "8131",
-        "9753",
+        "5967",
         "12522"
       ],
       "reserve": [
@@ -1512,12 +1512,6 @@
           "nfl_team": "DEN"
         },
         {
-          "player_id": "11618",
-          "name": "Jalen McMillan",
-          "position": "WR",
-          "nfl_team": "TB"
-        },
-        {
           "player_id": "11625",
           "name": "Adonai Mitchell",
           "position": "WR",
@@ -1653,16 +1647,15 @@
       "starters": [
         "8183",
         "12533",
-        "7588",
+        "8155",
         "8112",
-        "12519",
+        "12526",
         "6794",
         "8130",
         "9488",
         "11563"
       ],
       "reserve": [
-        "11618",
         "5022"
       ],
       "taxi": [
@@ -2218,6 +2211,26 @@
           "roster_id": 7,
           "team_name": "My Bench is Better",
           "display_name": "jerryweitzman"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1437222832747581440",
+      "transaction_week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797023134937,
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "11618",
+          "name": "Jalen McMillan",
+          "position": "WR",
+          "nfl_team": "TB",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
         }
       ],
       "draft_picks": []
