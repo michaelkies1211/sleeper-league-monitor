@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:25:42.612268+00:00",
+  "generated_at": "2026-12-14T05:03:32.548006+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 14,
@@ -332,9 +332,9 @@
         "9509",
         "8146",
         "2216",
-        "13276",
+        "11628",
         "11604",
-        "5850",
+        "11729",
         "3257"
       ],
       "reserve": [
@@ -1395,6 +1395,12 @@
           "nfl_team": "NYG"
         },
         {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "nfl_team": "TEN"
+        },
+        {
           "player_id": "12540",
           "name": "Chimere Dike",
           "position": "WR",
@@ -1429,12 +1435,6 @@
           "name": "Christian McCaffrey",
           "position": "RB",
           "nfl_team": "SF"
-        },
-        {
-          "player_id": "4039",
-          "name": "Cooper Kupp",
-          "position": "WR",
-          "nfl_team": "SEA"
         },
         {
           "player_id": "421",
@@ -1485,7 +1485,7 @@
         "11584",
         "7564",
         "7547",
-        "4039",
+        "12520",
         "9484",
         "13345",
         "7611"
@@ -2211,6 +2211,36 @@
           "roster_id": 7,
           "team_name": "My Bench is Better",
           "display_name": "jerryweitzman"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1437869791917375488",
+      "transaction_week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797177382024,
+      "adds": [
+        {
+          "player_id": "12520",
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "nfl_team": "TEN",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "4039",
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "nfl_team": "SEA",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
         }
       ],
       "draft_picks": []
