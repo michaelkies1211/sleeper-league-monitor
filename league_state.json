@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T22:34:36.610505+00:00",
+  "generated_at": "2026-12-15T16:47:12.545148+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
-  "current_week": 14,
+  "current_week": 15,
   "rosters": [
     {
       "roster_id": 1,
@@ -332,9 +332,9 @@
         "9509",
         "8146",
         "2216",
-        "11628",
+        "13276",
         "11604",
-        "11729",
+        "5850",
         "3257"
       ],
       "reserve": [
@@ -809,13 +809,13 @@
       "starters": [
         "6770",
         "8150",
-        "6790",
+        "7543",
         "6786",
-        "9502",
+        "9997",
         "8137",
         "4217",
-        "7543",
-        "4943"
+        "4866",
+        "9228"
       ],
       "reserve": [],
       "taxi": [
@@ -1602,12 +1602,6 @@
           "nfl_team": "MIN"
         },
         {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "nfl_team": "JAX"
-        },
-        {
           "player_id": "7588",
           "name": "Javonte Williams",
           "position": "RB",
@@ -1638,6 +1632,12 @@
           "nfl_team": "SF"
         },
         {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "nfl_team": "JAX"
+        },
+        {
           "player_id": "9488",
           "name": "Jaxon Smith-Njigba",
           "position": "WR",
@@ -1646,7 +1646,7 @@
       ],
       "starters": [
         "8183",
-        "12534",
+        "7588",
         "8155",
         "8112",
         "12526",
@@ -1665,286 +1665,6 @@
     }
   ],
   "transactions": [
-    {
-      "transaction_id": "1433644649712455680",
-      "transaction_week": 12,
-      "type": "waiver",
-      "status": "complete",
-      "created": 1796170029623,
-      "adds": [
-        {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "nfl_team": "CIN",
-          "roster_id": 4,
-          "team_name": "MEDIC! ",
-          "display_name": "robshanahan"
-        }
-      ],
-      "drops": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1433643844460613632",
-      "transaction_week": 12,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796169837635,
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "4017",
-          "name": "Deshaun Watson",
-          "position": "QB",
-          "nfl_team": "CLE",
-          "roster_id": 4,
-          "team_name": "MEDIC! ",
-          "display_name": "robshanahan"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1433615471072022528",
-      "transaction_week": 12,
-      "type": "waiver",
-      "status": "complete",
-      "created": 1796163072893,
-      "adds": [
-        {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
-          "position": "QB",
-          "nfl_team": "NO",
-          "roster_id": 7,
-          "team_name": "My Bench is Better",
-          "display_name": "jerryweitzman"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "4177",
-          "name": "Mack Hollins",
-          "position": "WR",
-          "nfl_team": "NE",
-          "roster_id": 7,
-          "team_name": "My Bench is Better",
-          "display_name": "jerryweitzman"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1432804217235451904",
-      "transaction_week": 12,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795969654906,
-      "adds": [
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "nfl_team": "JAX",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "nfl_team": "CIN",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1432790842413682688",
-      "transaction_week": 12,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795966466099,
-      "adds": [
-        {
-          "player_id": "6783",
-          "name": "Jerry Jeudy",
-          "position": "WR",
-          "nfl_team": "CLE",
-          "roster_id": 7,
-          "team_name": "My Bench is Better",
-          "display_name": "jerryweitzman"
-        }
-      ],
-      "drops": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1432195476333023232",
-      "transaction_week": 12,
-      "type": "waiver",
-      "status": "complete",
-      "created": 1795824519765,
-      "adds": [
-        {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "nfl_team": "JAX",
-          "roster_id": 10,
-          "team_name": "Seal Team Nix",
-          "display_name": "efritz0"
-        }
-      ],
-      "drops": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1432182760352530432",
-      "transaction_week": 12,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795821488039,
-      "adds": [
-        {
-          "player_id": "12773",
-          "name": "DJ Uiagalelei",
-          "position": "QB",
-          "nfl_team": "LAC",
-          "roster_id": 3,
-          "team_name": "Still under Construction",
-          "display_name": "Zabsocal"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "nfl_team": "CIN",
-          "roster_id": 3,
-          "team_name": "Still under Construction",
-          "display_name": "Zabsocal"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1432105207692546048",
-      "transaction_week": 12,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795802998043,
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "nfl_team": "JAX",
-          "roster_id": 10,
-          "team_name": "Seal Team Nix",
-          "display_name": "efritz0"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1432087303253143552",
-      "transaction_week": 12,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795798729293,
-      "adds": [
-        {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "nfl_team": "JAX",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "nfl_team": "LAC",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431365959989366784",
-      "transaction_week": 12,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795626747656,
-      "adds": [
-        {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "nfl_team": "CIN",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "nfl_team": "JAX",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431320067525607424",
-      "transaction_week": 12,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795615806040,
-      "adds": [
-        {
-          "player_id": "12540",
-          "name": "Chimere Dike",
-          "position": "WR",
-          "nfl_team": "TEN",
-          "roster_id": 9,
-          "team_name": "Skins",
-          "display_name": "pauljacobson97"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "8136",
-          "name": "Rachaad White",
-          "position": "RB",
-          "nfl_team": "WAS",
-          "roster_id": 9,
-          "team_name": "Skins",
-          "display_name": "pauljacobson97"
-        }
-      ],
-      "draft_picks": []
-    },
     {
       "transaction_id": "1436109883484176384",
       "transaction_week": 13,
@@ -2211,6 +1931,36 @@
           "roster_id": 7,
           "team_name": "My Bench is Better",
           "display_name": "jerryweitzman"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1438353463212793856",
+      "transaction_week": 14,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797292698246,
+      "adds": [
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "nfl_team": "JAX",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "nfl_team": "JAX",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
         }
       ],
       "draft_picks": []
