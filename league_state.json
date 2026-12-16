@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:03:05.498713+00:00",
+  "generated_at": "2026-12-16T18:55:50.013604+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 15,
@@ -218,12 +218,6 @@
           "nfl_team": "ARI"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "nfl_team": "DET"
-        },
-        {
           "player_id": "12484",
           "name": "Jayden Higgins",
           "position": "WR",
@@ -320,6 +314,12 @@
           "nfl_team": "LAR"
         },
         {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "nfl_team": "TB"
+        },
+        {
           "player_id": "9509",
           "name": "Bijan Robinson",
           "position": "RB",
@@ -328,7 +328,7 @@
       ],
       "starters": [
         "11566",
-        "3198",
+        "9506",
         "9509",
         "8146",
         "2216",
@@ -1335,12 +1335,6 @@
       "team_name": "Skins",
       "players": [
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "nfl_team": "JAX"
-        },
-        {
           "player_id": "10232",
           "name": "Michael Wilson",
           "position": "WR",
@@ -1473,6 +1467,12 @@
           "nfl_team": "NE"
         },
         {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "nfl_team": "TB"
+        },
+        {
           "player_id": "9484",
           "name": "Tucker Kraft",
           "position": "TE",
@@ -1486,7 +1486,7 @@
         "7564",
         "7547",
         "12520",
-        "9484",
+        "12498",
         "13345",
         "7611"
       ],
@@ -1936,6 +1936,56 @@
       "draft_picks": []
     },
     {
+      "transaction_id": "1438678407201189888",
+      "transaction_week": 14,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797370170931,
+      "adds": [
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "nfl_team": "TB",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "nfl_team": "DET",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1438643945209880576",
+      "transaction_week": 14,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1797361954552,
+      "adds": [
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "nfl_team": "TB",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
       "transaction_id": "1438353463212793856",
       "transaction_week": 14,
       "type": "free_agent",
@@ -2131,6 +2181,36 @@
           "roster_id": 2,
           "team_name": "To Infinity and Bijan!",
           "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1438941739975991296",
+      "transaction_week": 15,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797432954356,
+      "adds": [
+        {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "nfl_team": "TB",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "nfl_team": "JAX",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
         }
       ],
       "draft_picks": []
