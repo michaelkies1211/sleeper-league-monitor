@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:55:50.013604+00:00",
+  "generated_at": "2026-12-17T00:56:01.866234+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 15,
@@ -335,7 +335,7 @@
         "13276",
         "11604",
         "5850",
-        "3257"
+        "11648"
       ],
       "reserve": [
         "11638",
@@ -808,7 +808,7 @@
       ],
       "starters": [
         "6770",
-        "8150",
+        "6790",
         "7543",
         "6786",
         "9997",
@@ -1602,6 +1602,12 @@
           "nfl_team": "MIN"
         },
         {
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "nfl_team": "JAX"
+        },
+        {
           "player_id": "7588",
           "name": "Javonte Williams",
           "position": "RB",
@@ -1630,12 +1636,6 @@
           "name": "Brock Purdy",
           "position": "QB",
           "nfl_team": "SF"
-        },
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "nfl_team": "JAX"
         },
         {
           "player_id": "9488",
@@ -1983,6 +1983,36 @@
         }
       ],
       "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1438389232249896960",
+      "transaction_week": 14,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797301226249,
+      "adds": [
+        {
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "nfl_team": "JAX",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "nfl_team": "JAX",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
+        }
+      ],
       "draft_picks": []
     },
     {
