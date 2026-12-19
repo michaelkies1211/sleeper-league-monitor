@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:15:36.655959+00:00",
+  "generated_at": "2026-12-19T23:53:21.761923+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 15,
@@ -359,12 +359,6 @@
           "nfl_team": "BUF"
         },
         {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "nfl_team": "NE"
-        },
-        {
           "player_id": "11610",
           "name": "Malik Washington",
           "position": "WR",
@@ -387,12 +381,6 @@
           "name": "Pat Bryant",
           "position": "WR",
           "nfl_team": "DEN"
-        },
-        {
-          "player_id": "12504",
-          "name": "Kaleb Johnson",
-          "position": "RB",
-          "nfl_team": "GB"
         },
         {
           "player_id": "12507",
@@ -431,6 +419,12 @@
           "nfl_team": "PIT"
         },
         {
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "nfl_team": "ARI"
+        },
+        {
           "player_id": "13317",
           "name": "Ted Hurst III",
           "position": "WR",
@@ -446,6 +440,12 @@
           "player_id": "13400",
           "name": "Justin Joly",
           "position": "TE",
+          "nfl_team": "MIA"
+        },
+        {
+          "player_id": "13405",
+          "name": "Kaytron Allen",
+          "position": "RB",
           "nfl_team": "MIA"
         },
         {
@@ -2211,6 +2211,66 @@
           "roster_id": 2,
           "team_name": "To Infinity and Bijan!",
           "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1440163886845140992",
+      "transaction_week": 15,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797724336877,
+      "adds": [
+        {
+          "player_id": "13297",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "nfl_team": "ARI",
+          "roster_id": 3,
+          "team_name": "Still under Construction",
+          "display_name": "Zabsocal"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "nfl_team": "NE",
+          "roster_id": 3,
+          "team_name": "Still under Construction",
+          "display_name": "Zabsocal"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1440161998334603264",
+      "transaction_week": 15,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797723886620,
+      "adds": [
+        {
+          "player_id": "13405",
+          "name": "Kaytron Allen",
+          "position": "RB",
+          "nfl_team": "MIA",
+          "roster_id": 3,
+          "team_name": "Still under Construction",
+          "display_name": "Zabsocal"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12504",
+          "name": "Kaleb Johnson",
+          "position": "RB",
+          "nfl_team": "GB",
+          "roster_id": 3,
+          "team_name": "Still under Construction",
+          "display_name": "Zabsocal"
         }
       ],
       "draft_picks": []
