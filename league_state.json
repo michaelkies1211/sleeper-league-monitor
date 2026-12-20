@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:08:05.992484+00:00",
+  "generated_at": "2026-12-20T20:02:55.842317+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 15,
@@ -1188,6 +1188,12 @@
           "nfl_team": "CHI"
         },
         {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "nfl_team": "CLE"
+        },
+        {
           "player_id": "12493",
           "name": "Oronde Gadsden",
           "position": "TE",
@@ -1272,12 +1278,6 @@
           "nfl_team": "GB"
         },
         {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "nfl_team": "DET"
-        },
-        {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
@@ -1311,12 +1311,12 @@
       "starters": [
         "9758",
         "12527",
-        "8408",
+        "11586",
         "8167",
         "6801",
         "11620",
         "1466",
-        "11586",
+        "9224",
         "11560"
       ],
       "reserve": [
@@ -2211,6 +2211,36 @@
           "roster_id": 2,
           "team_name": "To Infinity and Bijan!",
           "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1440426559591710720",
+      "transaction_week": 15,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797786962940,
+      "adds": [
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "nfl_team": "CLE",
+          "roster_id": 8,
+          "team_name": "Stroud Boys",
+          "display_name": "steve4rip"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "nfl_team": "DET",
+          "roster_id": 8,
+          "team_name": "Stroud Boys",
+          "display_name": "steve4rip"
         }
       ],
       "draft_picks": []
