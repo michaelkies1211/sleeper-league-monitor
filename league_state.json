@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T03:55:22.303579+00:00",
+  "generated_at": "2026-12-22T11:33:25.164408+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
-  "current_week": 15,
+  "current_week": 16,
   "rosters": [
     {
       "roster_id": 1,
@@ -1645,15 +1645,15 @@
         }
       ],
       "starters": [
-        "8183",
+        "11563",
         "7588",
         "8155",
+        "9488",
         "8112",
-        "12526",
         "6794",
         "8130",
-        "9488",
-        "11563"
+        "12526",
+        "8183"
       ],
       "reserve": [
         "5022"
@@ -1665,276 +1665,6 @@
     }
   ],
   "transactions": [
-    {
-      "transaction_id": "1436109883484176384",
-      "transaction_week": 13,
-      "type": "waiver",
-      "status": "complete",
-      "created": 1796757787155,
-      "adds": [
-        {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "nfl_team": "LAC",
-          "roster_id": 5,
-          "team_name": "Beantown Bashers ",
-          "display_name": "BeantownBasher"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "96",
-          "name": "Aaron Rodgers",
-          "position": "QB",
-          "nfl_team": null,
-          "roster_id": 5,
-          "team_name": "Beantown Bashers ",
-          "display_name": "BeantownBasher"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1435397682125365248",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796587985120,
-      "adds": [
-        {
-          "player_id": "4039",
-          "name": "Cooper Kupp",
-          "position": "WR",
-          "nfl_team": "SEA",
-          "roster_id": 9,
-          "team_name": "Skins",
-          "display_name": "pauljacobson97"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "11637",
-          "name": "Keon Coleman",
-          "position": "WR",
-          "nfl_team": "BUF",
-          "roster_id": 9,
-          "team_name": "Skins",
-          "display_name": "pauljacobson97"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1435076190225309696",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796511335477,
-      "adds": [
-        {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "nfl_team": "NYG",
-          "roster_id": 7,
-          "team_name": "My Bench is Better",
-          "display_name": "jerryweitzman"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "nfl_team": "TEN",
-          "roster_id": 7,
-          "team_name": "My Bench is Better",
-          "display_name": "jerryweitzman"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1434690275376136192",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796419326208,
-      "adds": [
-        {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "nfl_team": "CIN",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "nfl_team": "JAX",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1434606286414041088",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796399301678,
-      "adds": [
-        {
-          "player_id": "8135",
-          "name": "Treylon Burks",
-          "position": "WR",
-          "nfl_team": "WAS",
-          "roster_id": 6,
-          "team_name": "PW crush dyn",
-          "display_name": "tpodesta"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "3286",
-          "name": "Demarcus Robinson",
-          "position": "WR",
-          "nfl_team": "SF",
-          "roster_id": 6,
-          "team_name": "PW crush dyn",
-          "display_name": "tpodesta"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1434606186958704640",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796399277966,
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "4454",
-          "name": "Kendrick Bourne",
-          "position": "WR",
-          "nfl_team": "ARI",
-          "roster_id": 6,
-          "team_name": "PW crush dyn",
-          "display_name": "tpodesta"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1433940835505831936",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796240645818,
-      "adds": [
-        {
-          "player_id": "11648",
-          "name": "Kedon Slovis",
-          "position": "QB",
-          "nfl_team": "ARI",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "10213",
-          "name": "Tre Tucker",
-          "position": "WR",
-          "nfl_team": "LV",
-          "roster_id": 2,
-          "team_name": "To Infinity and Bijan!",
-          "display_name": "michaelkies"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1433883994079903744",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796227093766,
-      "adds": [
-        {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "nfl_team": "NE",
-          "roster_id": 3,
-          "team_name": "Still under Construction",
-          "display_name": "Zabsocal"
-        }
-      ],
-      "drops": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1433883610376581120",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796227002284,
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "12773",
-          "name": "DJ Uiagalelei",
-          "position": "QB",
-          "nfl_team": "LAC",
-          "roster_id": 3,
-          "team_name": "Still under Construction",
-          "display_name": "Zabsocal"
-        }
-      ],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1433860527951454208",
-      "transaction_week": 13,
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796221499005,
-      "adds": [
-        {
-          "player_id": "4972",
-          "name": "Mason Rudolph",
-          "position": "QB",
-          "nfl_team": "PIT",
-          "roster_id": 7,
-          "team_name": "My Bench is Better",
-          "display_name": "jerryweitzman"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "11562",
-          "name": "Spencer Rattler",
-          "position": "QB",
-          "nfl_team": "NO",
-          "roster_id": 7,
-          "team_name": "My Bench is Better",
-          "display_name": "jerryweitzman"
-        }
-      ],
-      "draft_picks": []
-    },
     {
       "transaction_id": "1438678407201189888",
       "transaction_week": 14,
