@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:13:22.439229+00:00",
+  "generated_at": "2026-12-23T14:52:54.347042+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 16,
@@ -10,6 +10,12 @@
       "display_name": "hfritz4",
       "team_name": "MyNabersLikelyaCokehead",
       "players": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "nfl_team": "LV"
+        },
         {
           "player_id": "10222",
           "name": "Jayden Reed",
@@ -51,6 +57,12 @@
           "name": "Woody Marks",
           "position": "RB",
           "nfl_team": "HOU"
+        },
+        {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "nfl_team": "TEN"
         },
         {
           "player_id": "12518",
@@ -101,12 +113,6 @@
           "nfl_team": "BUF"
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE",
-          "nfl_team": "BAL"
-        },
-        {
           "player_id": "5967",
           "name": "Tony Pollard",
           "position": "RB",
@@ -143,12 +149,6 @@
           "nfl_team": "KC"
         },
         {
-          "player_id": "9508",
-          "name": "Tyjae Spears",
-          "position": "RB",
-          "nfl_team": "TEN"
-        },
-        {
           "player_id": "9753",
           "name": "Zach Charbonnet",
           "position": "RB",
@@ -182,6 +182,12 @@
       "team_name": "To Infinity and Bijan!",
       "players": [
         {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "nfl_team": "NE"
+        },
+        {
           "player_id": "11566",
           "name": "Jayden Daniels",
           "position": "QB",
@@ -212,12 +218,6 @@
           "nfl_team": "SF"
         },
         {
-          "player_id": "11648",
-          "name": "Kedon Slovis",
-          "position": "QB",
-          "nfl_team": "ARI"
-        },
-        {
           "player_id": "12484",
           "name": "Jayden Higgins",
           "position": "WR",
@@ -228,6 +228,12 @@
           "name": "Terrance Ferguson",
           "position": "TE",
           "nfl_team": "LAR"
+        },
+        {
+          "player_id": "12511",
+          "name": "Will Howard",
+          "position": "QB",
+          "nfl_team": "PIT"
         },
         {
           "player_id": "13276",
@@ -263,12 +269,6 @@
           "player_id": "3198",
           "name": "Derrick Henry",
           "position": "RB",
-          "nfl_team": "BAL"
-        },
-        {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
-          "position": "QB",
           "nfl_team": "BAL"
         },
         {
@@ -335,7 +335,7 @@
         "11628",
         "11604",
         "5850",
-        "3257"
+        "11292"
       ],
       "reserve": [
         "11638",
@@ -710,12 +710,6 @@
           "nfl_team": "PHI"
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
-          "position": "WR",
-          "nfl_team": "ARI"
-        },
-        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
@@ -774,6 +768,12 @@
           "name": "Kyren Williams",
           "position": "RB",
           "nfl_team": "LAR"
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "nfl_team": "DET"
         },
         {
           "player_id": "9228",
@@ -1341,10 +1341,10 @@
           "nfl_team": "ARI"
         },
         {
-          "player_id": "11557",
-          "name": "Joe Milton",
+          "player_id": "11562",
+          "name": "Spencer Rattler",
           "position": "QB",
-          "nfl_team": "PHI"
+          "nfl_team": "NO"
         },
         {
           "player_id": "11564",
@@ -1467,10 +1467,10 @@
           "nfl_team": "NE"
         },
         {
-          "player_id": "8111",
-          "name": "Cade Otton",
+          "player_id": "7694",
+          "name": "Tommy Tremble",
           "position": "TE",
-          "nfl_team": "TB"
+          "nfl_team": "CAR"
         },
         {
           "player_id": "9484",
@@ -1486,9 +1486,9 @@
         "7564",
         "7547",
         "12520",
-        "12498",
+        "7694",
         "13345",
-        "421"
+        "11562"
       ],
       "reserve": [
         "10232",
@@ -1946,6 +1946,136 @@
       "draft_picks": []
     },
     {
+      "transaction_id": "1441364007528185856",
+      "transaction_week": 15,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1798010467944,
+      "adds": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "nfl_team": "SEA",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1441362500741271552",
+      "transaction_week": 15,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798010108699,
+      "adds": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "nfl_team": "LV",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "9508",
+          "name": "Tyjae Spears",
+          "position": "RB",
+          "nfl_team": "TEN",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1441278698404732928",
+      "transaction_week": 15,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1797990128664,
+      "adds": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "nfl_team": "LV",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1441277728945901568",
+      "transaction_week": 15,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797989897527,
+      "adds": [
+        {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "nfl_team": "TEN",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5012",
+          "name": "Mark Andrews",
+          "position": "TE",
+          "nfl_team": "BAL",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1440465497249292288",
+      "transaction_week": 15,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797796246400,
+      "adds": [
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "nfl_team": "DET",
+          "roster_id": 5,
+          "team_name": "Beantown Bashers ",
+          "display_name": "BeantownBasher"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "nfl_team": "ARI",
+          "roster_id": 5,
+          "team_name": "Beantown Bashers ",
+          "display_name": "BeantownBasher"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
       "transaction_id": "1440426559591710720",
       "transaction_week": 15,
       "type": "free_agent",
@@ -2058,6 +2188,126 @@
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "nfl_team": "JAX",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1441476734435209216",
+      "transaction_week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798037344133,
+      "adds": [
+        {
+          "player_id": "12511",
+          "name": "Will Howard",
+          "position": "QB",
+          "nfl_team": "PIT",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "3257",
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "nfl_team": "BAL",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1441472484061765632",
+      "transaction_week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798036330765,
+      "adds": [
+        {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "nfl_team": "NE",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "nfl_team": "ARI",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1441378293717692416",
+      "transaction_week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798013874037,
+      "adds": [
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "nfl_team": "CAR",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "nfl_team": "TB",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1441378202189598721",
+      "transaction_week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798013852216,
+      "adds": [
+        {
+          "player_id": "11562",
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "nfl_team": "NO",
+          "roster_id": 9,
+          "team_name": "Skins",
+          "display_name": "pauljacobson97"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "nfl_team": "PHI",
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
