@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:27:31.060294+00:00",
+  "generated_at": "2026-12-25T17:43:36.992929+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 16,
@@ -1602,12 +1602,6 @@
           "nfl_team": "MIN"
         },
         {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "nfl_team": "JAX"
-        },
-        {
           "player_id": "7588",
           "name": "Javonte Williams",
           "position": "RB",
@@ -1648,16 +1642,14 @@
         "11563",
         "7588",
         "12534",
+        "12519",
         "9488",
-        "8112",
         "6794",
         "8130",
         "12526",
         "8183"
       ],
-      "reserve": [
-        "5022"
-      ],
+      "reserve": [],
       "taxi": [
         "13274",
         "13347"
@@ -2191,6 +2183,26 @@
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1442243661776556032",
+      "transaction_week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798220193860,
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "6806",
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "nfl_team": "JAX",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
         }
       ],
       "draft_picks": []
