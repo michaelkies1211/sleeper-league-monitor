@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:33:07.774837+00:00",
+  "generated_at": "2026-12-25T10:27:31.060294+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 16,
@@ -101,6 +101,12 @@
           "nfl_team": "SF"
         },
         {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "nfl_team": "ARI"
+        },
+        {
           "player_id": "2133",
           "name": "Davante Adams",
           "position": "WR",
@@ -123,12 +129,6 @@
           "name": "Jonathan Taylor",
           "position": "RB",
           "nfl_team": "IND"
-        },
-        {
-          "player_id": "8126",
-          "name": "Wan'Dale Robinson",
-          "position": "WR",
-          "nfl_team": "TEN"
         },
         {
           "player_id": "8131",
@@ -2191,6 +2191,36 @@
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1441642065980043264",
+      "transaction_week": 16,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798076762245,
+      "adds": [
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "nfl_team": "ARI",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8126",
+          "name": "Wan'Dale Robinson",
+          "position": "WR",
+          "nfl_team": "TEN",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
         }
       ],
       "draft_picks": []
