@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:43:36.992929+00:00",
+  "generated_at": "2026-12-25T22:51:43.384881+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 16,
@@ -188,12 +188,6 @@
           "nfl_team": "NE"
         },
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "nfl_team": "SEA"
-        },
-        {
           "player_id": "11566",
           "name": "Jayden Daniels",
           "position": "QB",
@@ -296,6 +290,12 @@
           "nfl_team": "SF"
         },
         {
+          "player_id": "8119",
+          "name": "Jahan Dotson",
+          "position": "WR",
+          "nfl_team": "ATL"
+        },
+        {
           "player_id": "8146",
           "name": "Garrett Wilson",
           "position": "WR",
@@ -331,11 +331,11 @@
         "5850",
         "3198",
         "8146",
-        "2216",
+        "8119",
         "13276",
         "11604",
-        "9509",
-        "9506"
+        "9506",
+        "11292"
       ],
       "reserve": [
         "11638",
@@ -1512,6 +1512,12 @@
           "nfl_team": "DEN"
         },
         {
+          "player_id": "11618",
+          "name": "Jalen McMillan",
+          "position": "WR",
+          "nfl_team": "TB"
+        },
+        {
           "player_id": "11625",
           "name": "Adonai Mitchell",
           "position": "WR",
@@ -1649,7 +1655,9 @@
         "12526",
         "8183"
       ],
-      "reserve": [],
+      "reserve": [
+        "8112"
+      ],
       "taxi": [
         "13274",
         "13347"
@@ -2185,6 +2193,56 @@
           "display_name": "pauljacobson97"
         }
       ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1442302110384295936",
+      "transaction_week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798234129094,
+      "adds": [
+        {
+          "player_id": "8119",
+          "name": "Jahan Dotson",
+          "position": "WR",
+          "nfl_team": "ATL",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "nfl_team": "SEA",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1442292701620899840",
+      "transaction_week": 16,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798231885870,
+      "adds": [
+        {
+          "player_id": "11618",
+          "name": "Jalen McMillan",
+          "position": "WR",
+          "nfl_team": "TB",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
+        }
+      ],
+      "drops": [],
       "draft_picks": []
     },
     {
