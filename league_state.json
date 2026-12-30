@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:20:27.943892+00:00",
+  "generated_at": "2026-12-30T15:05:55.204238+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 17,
@@ -10,12 +10,6 @@
       "display_name": "hfritz4",
       "team_name": "MyNabersLikelyaCokehead",
       "players": [
-        {
-          "player_id": "10213",
-          "name": "Tre Tucker",
-          "position": "WR",
-          "nfl_team": "LV"
-        },
         {
           "player_id": "10222",
           "name": "Jayden Reed",
@@ -57,12 +51,6 @@
           "name": "Woody Marks",
           "position": "RB",
           "nfl_team": "HOU"
-        },
-        {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR",
-          "nfl_team": "TEN"
         },
         {
           "player_id": "12518",
@@ -111,6 +99,18 @@
           "name": "Davante Adams",
           "position": "WR",
           "nfl_team": "LAR"
+        },
+        {
+          "player_id": "2306",
+          "name": "Jameis Winston",
+          "position": "QB",
+          "nfl_team": "NYG"
+        },
+        {
+          "player_id": "3257",
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "nfl_team": "BAL"
         },
         {
           "player_id": "4984",
@@ -181,12 +181,6 @@
       "display_name": "michaelkies",
       "team_name": "To Infinity and Bijan!",
       "players": [
-        {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "nfl_team": "NE"
-        },
         {
           "player_id": "11566",
           "name": "Jayden Daniels",
@@ -278,6 +272,12 @@
           "nfl_team": "GB"
         },
         {
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "position": "RB",
+          "nfl_team": "BAL"
+        },
+        {
           "player_id": "6803",
           "name": "Brandon Aiyuk",
           "position": "WR",
@@ -329,7 +329,7 @@
       "starters": [
         "11566",
         "9509",
-        "3198",
+        "5995",
         "8146",
         "2216",
         "13276",
@@ -369,12 +369,6 @@
           "name": "Xavier Worthy",
           "position": "WR",
           "nfl_team": "KC"
-        },
-        {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "nfl_team": "LV"
         },
         {
           "player_id": "12492",
@@ -429,6 +423,12 @@
           "name": "Ted Hurst III",
           "position": "WR",
           "nfl_team": "TB"
+        },
+        {
+          "player_id": "13349",
+          "name": "Eli Stowers",
+          "position": "TE",
+          "nfl_team": "PHI"
         },
         {
           "player_id": "13353",
@@ -509,7 +509,7 @@
         "4046"
       ],
       "reserve": [
-        "13287",
+        "11610",
         "13353"
       ],
       "taxi": [
@@ -1512,6 +1512,12 @@
           "nfl_team": "DEN"
         },
         {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "nfl_team": "NO"
+        },
+        {
           "player_id": "11618",
           "name": "Jalen McMillan",
           "position": "WR",
@@ -1917,6 +1923,176 @@
       "draft_picks": []
     },
     {
+      "transaction_id": "1443891020864425984",
+      "transaction_week": 16,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798612954874,
+      "adds": [
+        {
+          "player_id": "13349",
+          "name": "Eli Stowers",
+          "position": "TE",
+          "nfl_team": "PHI",
+          "roster_id": 3,
+          "team_name": "Still under Construction",
+          "display_name": "Zabsocal"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12483",
+          "name": "Jack Bech",
+          "position": "WR",
+          "nfl_team": "LV",
+          "roster_id": 3,
+          "team_name": "Still under Construction",
+          "display_name": "Zabsocal"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1443853014967283712",
+      "transaction_week": 16,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798603893561,
+      "adds": [
+        {
+          "player_id": "3257",
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "nfl_team": "BAL",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "nfl_team": "TEN",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1443852941218844672",
+      "transaction_week": 16,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1798603875978,
+      "adds": [
+        {
+          "player_id": "3257",
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "nfl_team": "BAL",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1443845885925535744",
+      "transaction_week": 16,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1798602193866,
+      "adds": [
+        {
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "nfl_team": "NYG",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1443845836822843392",
+      "transaction_week": 16,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798602182159,
+      "adds": [
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "nfl_team": "NO",
+          "roster_id": 10,
+          "team_name": "Seal Team Nix",
+          "display_name": "efritz0"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1443664516008132608",
+      "transaction_week": 16,
+      "type": "waiver",
+      "status": "complete",
+      "created": 1798558951907,
+      "adds": [
+        {
+          "player_id": "2306",
+          "name": "Jameis Winston",
+          "position": "QB",
+          "nfl_team": "NYG",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "nfl_team": "LV",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1443041433832402944",
+      "transaction_week": 16,
+      "type": "waiver",
+      "status": "failed",
+      "created": 1798410397541,
+      "adds": [
+        {
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "position": "RB",
+          "nfl_team": "NO",
+          "roster_id": 5,
+          "team_name": "Beantown Bashers ",
+          "display_name": "BeantownBasher"
+        }
+      ],
+      "drops": [],
+      "draft_picks": []
+    },
+    {
       "transaction_id": "1442302110384295936",
       "transaction_week": 16,
       "type": "free_agent",
@@ -2162,6 +2338,36 @@
           "roster_id": 9,
           "team_name": "Skins",
           "display_name": "pauljacobson97"
+        }
+      ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1443996879728709632",
+      "transaction_week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798638193593,
+      "adds": [
+        {
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "position": "RB",
+          "nfl_team": "BAL",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "nfl_team": "NE",
+          "roster_id": 2,
+          "team_name": "To Infinity and Bijan!",
+          "display_name": "michaelkies"
         }
       ],
       "draft_picks": []
