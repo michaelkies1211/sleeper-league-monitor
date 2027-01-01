@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:31:35.721489+00:00",
+  "generated_at": "2027-01-01T08:15:14.188475+00:00",
   "league_id": "1314660185330954240",
   "league_name": "Ladera Ranch Dynasty League",
   "current_week": 17,
@@ -10,6 +10,12 @@
       "display_name": "hfritz4",
       "team_name": "MyNabersLikelyaCokehead",
       "players": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "nfl_team": "LV"
+        },
         {
           "player_id": "10222",
           "name": "Jayden Reed",
@@ -1475,7 +1481,7 @@
       ],
       "starters": [
         "6804",
-        "4034",
+        "12495",
         "7611",
         "7564",
         "7547",
@@ -2334,6 +2340,26 @@
           "display_name": "pauljacobson97"
         }
       ],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1444624468914761728",
+      "transaction_week": 17,
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798787822516,
+      "adds": [
+        {
+          "player_id": "10213",
+          "name": "Tre Tucker",
+          "position": "WR",
+          "nfl_team": "LV",
+          "roster_id": 1,
+          "team_name": "MyNabersLikelyaCokehead",
+          "display_name": "hfritz4"
+        }
+      ],
+      "drops": [],
       "draft_picks": []
     },
     {
